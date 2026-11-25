@@ -1,0 +1,60 @@
+:root {
+    --brand-primary: #1e3a8a;
+    --brand-accent: #2563eb;
+    --brand-bg: #f8fafc;
+}
+body {
+    background-color: var(--brand-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+main {
+    flex: 1;
+}
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.3px;
+}
+.hero-section {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: #fff;
+    padding: 4.5rem 0;
+}
+.course-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+}
+.course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+.course-thumb {
+    height: 180px;
+    object-fit: cover;
+}
+.stat-card {
+    border: none;
+    border-left: 4px solid var(--brand-accent);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+.certificate-frame {
+    border: 10px double #1e3a8a;
+    background: #fff;
+    padding: 3rem;
+    position: relative;
+}
+@media print {
+    .no-print, nav, footer {
+        display: none !important;
+    }
+    body {
+        background: #fff !important;
+    }
+    .certificate-frame {
+        box-shadow: none !important;
+        margin: 0 !important;
+    }
+}
