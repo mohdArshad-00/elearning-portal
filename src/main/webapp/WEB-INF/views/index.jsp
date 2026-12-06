@@ -51,7 +51,7 @@
 
 <section class="container my-5">
     <div class="d-flex justify-content-between align-items-center mb-4">
-        <h2 class="h3 fw-bold mb-0">Featured Courses</h2>
+        <h2 class="h3 fw-bold mb-0">Industry-ready IT Courses </h2>
         <a href="${pageContext.request.contextPath}/courses" class="btn btn-outline-primary btn-sm">View All</a>
     </div>
     <div class="row g-4">
